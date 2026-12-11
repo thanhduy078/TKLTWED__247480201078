@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý khách hàng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>QUẢN LÝ KHÁCH HÀNG</h2>
+
+    <form action="xuly_khachhang.php" method="post">
+
+        <label>Số CMND:</label>
+        <input type="text" name="SO_CMND" required>
+
+        <label>Họ tên:</label>
+        <input type="text" name="HoTen">
+
+        <label>Địa chỉ:</label>
+        <input type="text" name="DiaChi">
+
+        <label>Giới tính:</label>
+        <select name="GioiTinh">
+            <option value="Nam">Nam</option>
+            <option value="Nữ">Nữ</option>
+        </select>
+
+        <label>Số điện thoại:</label>
+        <input type="text" name="SDT">
+
+        <button type="submit" name="them">Thêm khách hàng</button>
+        <button type="submit" name="sua">Cập nhật khách hàng</button>
+
+    </form>
+
+    <hr>
+
+    <h3>XÓA KHÁCH HÀNG</h3>
+
+    <form action="xuly_khachhang.php" method="post">
+        <label>Nhập số CMND cần xóa:</label>
+        <input type="text" name="SO_CMND" required>
+        <button type="submit" name="xoa">Xóa khách hàng</button>
+    </form>
+
+    <hr>
+
+    <form action="xuly_khachhang.php" method="post">
+        <button type="submit" name="xem">Danh sách khách hàng</button>
+        
+    </form>
+<link rel="stylesheet" href="style.css">
+</div>
+
+</body>
+</html>

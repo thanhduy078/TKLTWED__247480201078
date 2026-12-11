@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="khung">
+
+    <h2>PHẦN MỀM QUẢN LÝ THUÊ PHÒNG CHO KHÁCH SẠN</h2>
+
+    <p>Vui lòng đăng nhập vào hệ thống để có thể sử dụng</p>
+
+    <form action="xuly_dangnhap.php" method="POST">
+
+        <table>
+            <tr>
+                <td>Tài khoản</td>
+                <td>
+                    <input type="text" name="taikhoan" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Mật khẩu</td>
+                <td>
+                    <input type="password" name="matkhau" required>
+                </td>
+            </tr>
+        </table>
+
+        <button type="submit">Đăng nhập</button>
+        <button type="reset">Thoát</button>
+
+    </form>
+
+    <p class="thongbao">
+        <script>
+            const params = new URLSearchParams(location.search);
+            if (params.has('loi')) {
+                document.write('Tài khoản hoặc mật khẩu không đúng!');
+            }
+            
+        </script>
+    </p>
+<link rel="stylesheet" href="style.css">
+</div>
+
+</body>
+</html>
