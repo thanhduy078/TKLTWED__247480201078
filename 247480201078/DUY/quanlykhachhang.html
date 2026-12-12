@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý khách hàng</title>
+</head>
+<body>
+
+<h2 align="center">QUẢN LÝ KHÁCH HÀNG</h2>
+
+<form action="quanlykhachhang.php" method="POST">
+
+    Số CMND:
+    <input type="text" name="cmnd"><br><br>
+
+    Họ tên:
+    <input type="text" name="hoten"><br><br>
+
+    Địa chỉ:
+    <input type="text" name="diachi"><br><br>
+
+    Giới tính:
+    <select name="gioitinh">
+        <option value="1">Nam</option>
+        <option value="0">Nữ</option>
+    </select><br><br>
+
+    Số điện thoại:
+    <input type="text" name="sdt"><br><br>
+
+    <button type="submit" name="them">Thêm</button>
+    <button type="submit" name="sua">Sửa</button>
+    <button type="submit" name="xoa">Xóa</button>
+    <button type="button" onclick="location.href='dangnhap.php'">
+        Thoát
+    </button>
+
+</form>
+
+</body>
+</html>
